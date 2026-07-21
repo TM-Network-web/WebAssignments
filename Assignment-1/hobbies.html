@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Hobbies</title>
+    <link rel="stylesheet" href="header.css">
+</head>
+
+<body>
+    <style>
+        main {
+           
+            display: flex;
+            align-items: center;
+            padding: 1rem;
+        }
+
+        .hobbies-sec {
+            max-width: 90%;
+            min-height: 70vh;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+        }
+
+        .hobbies-sec img{
+            border-radius: 12px;
+            max-height: 60% ;
+            max-width: 40%;
+        }
+
+        .hobbies {
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .hobbies h2 {
+            color: #9731F9;
+            font-size: 2rem;
+        }
+
+        ul{
+            display: grid;
+            gap: 1rem;
+        }
+       
+        @media (max-width:894px) {
+            .hobbies-sec{
+                flex-direction: column;
+            }
+
+            .hobbies-sec img{
+                max-width: 60%;
+            }
+        }
+
+    </style>
+
+    <header>
+        <div class="header-content">
+            <a href="home.html">
+
+                <h1>Tayyab Website</h1>
+            </a>
+            <nav class="nav-links">
+                <a href="home.html">Home</a>
+                <a href="hobbies.html">Hobbies</a>
+                <a href="about.html">About </a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hobbies-sec">
+
+           
+            <div class="hobbies">
+                <h2>My Hobbies</h2>
+                <p>
+                    I enjoy spending my free time learning new technologies and doing activities
+                    that improve my creativity and knowledge.
+                </p>
+
+                <ul>
+                    <li>Web Development</li>
+                    <li>Programming</li>
+                    <li>Reading Technology Articles</li>
+                    <li>Learning AI and Cybersecurity</li>
+                    <li>Playing Cricket</li>
+                    <li>Watching Educational Videos</li>
+                </ul>
+
+            </div>
+
+             <img src="./images/hobbies.jpg" alt="hobbies">
+
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Muhammad Tayyab. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>

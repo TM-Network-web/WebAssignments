@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <link rel="stylesheet" href="header.css">
+</head>
+
+<body>
+
+    <style>
+
+        .about-sec{
+            max-width: 90%;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+        }
+
+        .about-right{
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .about-right::before{
+            content: "";
+            max-width: 250px;
+            width: 100%;
+            max-height:520px ;
+            height: 100%;
+            border-radius: 80%;
+            background-color: #9731F9;
+            position: absolute;
+            right: 22%;
+            top: -2%;
+            
+        }
+        .about-right img{
+            max-width: 250px;
+            border-radius: 80%;
+            z-index: 100;
+        }
+
+        .about-sec .about-left{
+            display: flex;
+            gap: .5rem;
+            flex-direction: column;
+
+        }
+        .about-left h1{
+            color: #9731F9;
+        }
+
+        .about-left button{
+            padding: .6rem 4rem;
+            width: fit-content;
+            align-self: center;
+            background-color: #9731F9;
+            color: white;
+            font-weight: 600;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease-in;
+        }
+        .about-left button:hover{
+            scale: 1.108;
+            
+        }
+
+        @media (max-width:750px) {
+            .about-sec{
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+      
+    </style>
+
+    <header>
+        <div class="header-content">
+            <a href="home.html">
+
+                <h1>Tayyab Website</h1>
+            </a>
+            <nav class="nav-links">
+                <a href="home.html">Home</a>
+                <a href="hobbies.html">Hobbies</a>
+                <a href="about.html">About </a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="about-sec">
+            <div class="about-left">
+                <h1>About Me</h1>
+
+                <p class="email">
+                    <h2>Email</h2>
+                    <span style="color: #9731F9; font-weight: 600; letter-spacing: 0.89px;">tayyab@xyz.com</span>
+                </p>
+                <p class="role">
+                    <h2>Role</h2>
+                    <span>Developer</span>
+                </p>
+
+
+                <p class="description">
+                    <h2>Description</h2>
+                   <span> My name is Muhammad Tayyab. I am a Computer Science student with a passion
+                    for software development and modern web technologies. I enjoy learning
+                    React, Node.js, MongoDB, and JavaScript. My goal is to become a skilled
+                    Full Stack Developer and continue learning about Artificial Intelligence,
+                    Cybersecurity, and Cloud Computing.
+                    </span>
+                </p>
+
+                <button >Learn More</button>
+            </div>
+
+            <div class="about-right">
+                <img src="./images/tayyab.png" alt="">
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Muhammad Tayyab. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>

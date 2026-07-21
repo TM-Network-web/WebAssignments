@@ -1,0 +1,119 @@
+
+
+
+
+
+main {
+    min-height: 100%;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 20px 0;
+}
+
+main .home-sec-1 {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.home-sec-1 img{
+    max-width: 200px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.324);
+}
+
+.home-sec-intro{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 800px;
+}
+
+.skill-sec h2{
+    text-align: center;
+    color: #9731F9;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.skills{
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    padding: 10px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.skills li{
+    list-style: none;
+    border-radius: 10px;
+    background-color: #d9d5dc52;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.324);
+}
+
+.skills li:hover{
+    transform: translateY(-4px);
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+
+.article-sec{
+    width: 90%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.article-sec h2{
+    color: #9731F9;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.article-sec .article{
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(270px,1fr));
+    gap: 2rem;
+}
+
+.article-sec .article article {
+    border-radius: 10px;
+    background-color: #d9d5dc52;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.324);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.article-sec .article article img{
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.article-sec .article article p{
+    padding: 1rem;
+}
+
+
+@media (max-width:650px) {
+    .article-sec .article{
+        flex-direction: column;
+    }
+
+    .home-sec-1{
+        flex-direction: column;
+    }
+}
