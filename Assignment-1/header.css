@@ -9,12 +9,35 @@ body {
     min-height: 100vh;
     min-width: 100vw;
     background-color: #FBF7FF;
+    transition: all 0.3s ease;
 }
+
+.dark-mode-btn{
+    padding: .5rem 1rem;
+    background-color: #9731F9;
+    color: white;
+    font-weight: 600; 
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.dark-mode-btn:hover{
+    background-color: #9831f9dd;
+}
+
+/* Thsi class is created for enabling dark mode  */
+.dark-mode{
+    background-color: rgb(30, 29, 29);
+    color: #FBF7FF;
+}
+
 header {
-    background-color: #d9d5dc52;
+    background-color: #d9d5dc50;
     height: 90px;
     width: 100%;
-
+    position: sticky;
+    top: 0;
 }
 
 .header-content {
@@ -32,19 +55,20 @@ header {
 
 header h1 {
     color: #9731F9;
-
 }
 
 
 header .nav-links {
     display: flex;
     gap: 18px;
+    align-items: center;
 
 }
 
 .nav-links  a {
     text-decoration: none;
-    color: rgb(41, 41, 41);
+    color: #9731F9;
+    font-weight: bold;
     letter-spacing: 1.2px;
     transition: all 0.4s ease;
 }
@@ -62,11 +86,9 @@ main {
     padding: 20px 0;
 }
 
-
-
 footer{
     text-align: center;
-    background-color: #d9d5dc52;
+    background-color: #d9d5dc8c;
     height: 100px;
     padding: 2rem;
 }

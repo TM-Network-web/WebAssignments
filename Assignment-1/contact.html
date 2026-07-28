@@ -22,18 +22,20 @@
             margin: 0 auto;
         }
 
-        .contact-sec img{
+        .contact-sec img {
             border-radius: 12px;
             max-width: 80%;
             width: 100%;
         }
+
         .contact-sec-right {
             padding: 1rem;
             display: flex;
             flex-direction: column;
             gap: 1rem;
         }
-        .contact-sec-right p{
+
+        .contact-sec-right p {
             max-width: 80%;
         }
 
@@ -68,7 +70,7 @@
             outline: none;
         }
 
-        textarea{
+        textarea {
             padding: 10px;
             border: 1px solid #ccc;
             border-radius: 5px;
@@ -77,15 +79,16 @@
             width: 100%;
             margin-top: 6px;
         }
-        textarea:focus{
-             border-color: skyblue;
+
+        textarea:focus {
+            border-color: skyblue;
             box-shadow: 0 0 8px skyblue;
             outline: none;
         }
 
-        .contact-form button{
+        .contact-form button {
             width: 80%;
-             padding: .6rem 0;
+            padding: .6rem 0;
             background-color: #9731F9;
             color: white;
             font-weight: 600;
@@ -95,22 +98,46 @@
             cursor: pointer;
             transition: all 0.3s ease-in;
         }
-        button:hover{
+
+        button:hover {
             background-color: #8029d1f4;
-            
+
+        }
+
+        #emailMessage {
+            font-size: 15px;
+            font-weight: 600;
+            margin-top: 8px;
+        }
+
+        .success {
+            color: green;
+        }
+
+        .error {
+            color: red;
+        }
+
+        .valid-input {
+            border: 2px solid green;
+        }
+
+        .invalid-input {
+            border: 2px solid red;
         }
 
         @media (max-width:650px) {
-            .contact-sec{
+            .contact-sec {
                 /* grid-template-columns: 1fr; */
                 display: flex;
                 flex-direction: column;
 
             }
-            .contact-sec img{
-            
-            max-width: 80%;
-        }
+
+            .contact-sec img {
+
+                max-width: 80%;
+            }
         }
     </style>
 
@@ -125,6 +152,7 @@
                 <a href="hobbies.html">Hobbies</a>
                 <a href="about.html">About </a>
                 <a href="contact.html">Contact</a>
+                <button class="dark-mode-btn">Dark Mode</button>
             </nav>
         </div>
     </header>
@@ -140,21 +168,29 @@
                 <p>Your satisfaction is our first priority, and we are commited to providing exceptional service and
                     support.</p>
 
-                <form class="contact-form">
+                <form class="contact-form" id="contactForm">
+
                     <label for="name">Full Name <span>*</span></label><br>
-                    <input placeholder="Enter your name..." type="text" id="name" name="name"><br><br>
+                    <input placeholder="Enter your name..." type="text" id="name" name="name">
+                    <br><br>
 
                     <label for="email">Email <span>*</span></label><br>
-                    <input placeholder="Enter your email..." type="email" id="email" name="email"><br><br>
+                    <input placeholder="Enter your email..." type="email" id="email" name="email">
 
-                    <label for="phone">Phone Number <span>*</span> </label><br>
-                    <input placeholder="Enter your phone number..." type="tel" id="phone" name="phone"><br><br>
+                    <p id="emailMessage"></p>
+
+                    <br>
+
+                    <label for="phone">Phone Number <span>*</span></label><br>
+                    <input placeholder="Enter your phone number..." type="tel" id="phone" name="phone">
+                    <br><br>
 
                     <label for="message">Message <span>*</span></label><br>
-                    <textarea placeholder="Write your message here..." id="message" rows="5"
-                        cols="30"></textarea><br><br>
+                    <textarea placeholder="Write your message here..." id="message" rows="5"></textarea>
 
-                    <button >Submit</button>
+                    <br><br>
+
+                    <button type="submit">Submit</button>
 
                 </form>
 
@@ -168,6 +204,8 @@
         <p>&copy; 2026 Muhammad Tayyab. All Rights Reserved.</p>
     </footer>
 
+    <script src="contactValidation.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>
